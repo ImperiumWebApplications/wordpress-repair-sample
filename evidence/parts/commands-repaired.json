@@ -1,0 +1,16 @@
+{
+ "backup": {
+  "files": 382,
+  "left": 11,
+  "notesStay": true,
+  "holds": [
+   "database.sqlite",
+   "files.zip",
+   "list.json"
+  ],
+  "oldestInDays": 25
+ },
+ "restore": "382 file(s) are back.\nCompared with the backup: the same rows and the same files.\n",
+ "restoreOnePlugin": "1 file(s) are back.\n",
+ "frontPage": 200
+}

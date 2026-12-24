@@ -1,0 +1,65 @@
+{
+ "steps": [
+  {
+   "what": "Backup of the live site",
+   "got": {
+    "name": "before-the-update",
+    "files": 732,
+    "tables": 21,
+    "rows": 2932,
+    "bytes": 49760991
+   },
+   "ms": 1886
+  },
+  {
+   "what": "Copy built from that backup",
+   "got": {
+    "differences": 0
+   },
+   "ms": 1093
+  },
+  {
+   "what": "The hole on the copy before the update",
+   "got": "open",
+   "ms": 1565
+  },
+  {
+   "what": "Notice bar 1.2 to 1.3 on the copy",
+   "got": "1.3",
+   "ms": 360
+  },
+  {
+   "what": "Everyday tasks on the copy",
+   "got": {
+    "done": 10,
+    "of": 10,
+    "errors": []
+   },
+   "ms": 6977
+  },
+  {
+   "what": "The hole on the copy after the update",
+   "got": "closed",
+   "ms": 540
+  },
+  {
+   "what": "Notice bar 1.2 to 1.3 on the live site",
+   "got": "1.3",
+   "ms": 1265
+  },
+  {
+   "what": "Everyday tasks on the live site",
+   "got": {
+    "done": 10,
+    "of": 10,
+    "errors": []
+   },
+   "ms": 10224
+  },
+  {
+   "what": "The hole on the live site after the update",
+   "got": "closed",
+   "ms": 710
+  }
+ ]
+}

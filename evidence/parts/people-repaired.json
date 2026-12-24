@@ -1,0 +1,36 @@
+{
+ "outside": [
+  "https://secure.gravatar.com/avatar/c8cd3c6427301eaf6665bccacd65ddb614527acc843a15463e3faba57124c351"
+ ],
+ "scriptErrors": [],
+ "menu": {
+  "buttonFrom": 276,
+  "buttonTo": 355,
+  "screen": 375,
+  "buttonHeight": 44,
+  "opens": true,
+  "reachesContact": true,
+  "buttonMovedBy": 0,
+  "smallestTarget": 48
+ },
+ "form": {
+  "sent": 3,
+  "said": [
+   "Thank you, we have your message. We will write back within a day."
+  ],
+  "arrived": 3
+ },
+ "ownerTesting": {
+  "sent": 1,
+  "said": "Thank you, we have your message. We will write back within a day.",
+  "arrived": 1
+ },
+ "withoutJavaScript": {
+  "arrived": 1,
+  "menuThere": true
+ },
+ "stranger": {
+  "newsNow": "Closed on Monday 4 January. Orders go out again on Tuesday.",
+  "scriptRan": false
+ }
+}

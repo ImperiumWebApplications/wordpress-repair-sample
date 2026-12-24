@@ -1,0 +1,11 @@
+node_modules/
+downloads/
+vendor-from-runner/
+sites/
+site/photos/
+evidence/pictures/
+report/report.html
+report/report.pdf
+report/portfolio-text.txt
+upload-to-*/
+.DS_Store

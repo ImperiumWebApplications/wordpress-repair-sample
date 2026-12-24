@@ -1,0 +1,46 @@
+{
+ "visitor": {
+  "sent": 10,
+  "arrived": 10,
+  "kept": 10,
+  "answer": {
+   "status": 200,
+   "says": "Thank you, we have your message. We will write back within a day."
+  },
+  "mail": {
+   "to": "owner@example.com",
+   "from": "Demo Pottery <website@demo-pottery.example>",
+   "replyTo": "maya@example.net",
+   "subject": "Message from Maya Hart"
+  }
+ },
+ "ownerTesting": {
+  "sent": 1,
+  "arrived": 1,
+  "from": "Demo Pottery <website@demo-pottery.example>"
+ },
+ "mailBroken": {
+  "says": "Thank you, we have your message. We will write back within a day.",
+  "refused": 1,
+  "arrived": 0,
+  "kept": true,
+  "ownerIsTold": true
+ },
+ "wrongAddress": {
+  "says": "Please add an email address we can answer to.",
+  "textStays": true,
+  "saved": 0
+ },
+ "addedReceivers": {
+  "firstSays": "Please add an email address we can answer to.",
+  "mails": 1,
+  "withMoreReceivers": 0,
+  "to": [
+   "owner@example.com"
+  ]
+ },
+ "trap": {
+  "mails": 0,
+  "keptAs": "spam"
+ }
+}

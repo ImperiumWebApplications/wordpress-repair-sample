@@ -1,0 +1,19 @@
+{
+ "outside": [],
+ "scriptErrors": [
+  "$ is not a function"
+ ],
+ "pictures": [
+  "found-computer-category.png",
+  "found-computer-contact.png",
+  "found-computer-front.png",
+  "found-computer-item.png",
+  "found-computer-shop.png",
+  "found-phone-category.png",
+  "found-phone-contact.png",
+  "found-phone-front.png",
+  "found-phone-item.png",
+  "found-phone-menu.png",
+  "found-phone-shop.png"
+ ]
+}

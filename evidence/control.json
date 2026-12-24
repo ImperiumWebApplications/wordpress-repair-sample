@@ -1,0 +1,124 @@
+{
+ "faults": [
+  {
+   "what": "The page has a fixed width again",
+   "test": "widths",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "One table is wider than a phone",
+   "test": "widths",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The menu script stops with an error",
+   "test": "people",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The form takes messages from signed-in people only",
+   "test": "contact",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "A mail that was not sent counts as sent",
+   "test": "contact",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The mail claims to come from the visitor's address",
+   "test": "contact",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Wrong email addresses are accepted",
+   "test": "contact",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Strangers can read the messages",
+   "test": "messages",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "A flood of messages floods the mailbox",
+   "test": "messages",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Old messages are never deleted",
+   "test": "messages",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Anybody may change the line of news",
+   "test": "stranger",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Another website can press the button for the owner",
+   "test": "stranger",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Code in the line of news runs",
+   "test": "stranger",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The shop sends the original photos again",
+   "test": "weight",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "Every card asks the database again",
+   "test": "database",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The leftovers of the slider are back",
+   "test": "database",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "An item without a category breaks the list",
+   "test": "halfItem",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The backup leaves out the photos",
+   "test": "backup",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The backup loses rows of one table",
+   "test": "backup",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  },
+  {
+   "what": "The way back also takes the newest messages away",
+   "test": "wayback",
+   "found": true,
+   "quietOnTheRepairedShop": true
+  }
+ ]
+}

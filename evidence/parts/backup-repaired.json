@@ -1,0 +1,66 @@
+{
+ "found": {
+  "files": [],
+  "jobs": []
+ },
+ "made": {
+  "name": "2026-12-24-021500",
+  "files": 382,
+  "tables": 21,
+  "rows": 540,
+  "bytes": 36291072,
+  "ms": 721
+ },
+ "insideThePublicFolder": "refused",
+ "restored": {
+  "files": 382,
+  "ms": 362
+ },
+ "differences": [],
+ "comparedWithTheSiteBeforeTheLoss": {
+  "files": 381,
+  "filesThatDiffer": 0,
+  "tables": 21,
+  "tablesThatDiffer": []
+ },
+ "photosAfterwards": {
+  "inTheShop": 12,
+  "there": 12
+ },
+ "messageIsBack": true,
+ "everydayAfterwards": {
+  "done": 10,
+  "of": 10,
+  "errors": []
+ },
+ "comparisonNotices": [
+  [
+   "table wp_postmeta"
+  ],
+  [
+   "round-vase.jpg"
+  ],
+  [
+   "round-vase.jpg"
+  ]
+ ],
+ "nights": {
+  "nights": 90,
+  "kept": 11,
+  "newest": "2027-03-31-021500",
+  "oldest": "2027-03-07-021500",
+  "all": [
+   "2027-03-31-021500",
+   "2027-03-30-021500",
+   "2027-03-29-021500",
+   "2027-03-28-021500",
+   "2027-03-27-021500",
+   "2027-03-26-021500",
+   "2027-03-25-021500",
+   "2027-03-24-021500",
+   "2027-03-21-021500",
+   "2027-03-14-021500",
+   "2027-03-07-021500"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "outside": [
+  "https://secure.gravatar.com/avatar/c8cd3c6427301eaf6665bccacd65ddb614527acc843a15463e3faba57124c351"
+ ],
+ "scriptErrors": [
+  "$ is not a function"
+ ],
+ "menu": {
+  "buttonFrom": 1113,
+  "buttonTo": 1180,
+  "screen": 375,
+  "buttonHeight": 41,
+  "opens": false,
+  "reachesContact": false,
+  "buttonMovedBy": 0
+ },
+ "form": {
+  "sent": 3,
+  "said": [
+   "Thank you! We will write back within a day."
+  ],
+  "arrived": 0
+ },
+ "ownerTesting": {
+  "sent": 1,
+  "said": "Thank you! We will write back within a day.",
+  "arrived": 1
+ },
+ "withoutJavaScript": {
+  "arrived": 0,
+  "menuThere": false
+ },
+ "stranger": {
+  "newsNow": "Everything half price",
+  "scriptRan": true
+ }
+}

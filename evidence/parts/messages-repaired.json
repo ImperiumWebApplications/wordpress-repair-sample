@@ -1,0 +1,17 @@
+{
+ "flood": {
+  "sent": 25,
+  "mails": 20,
+  "kept": 25
+ },
+ "strangersReading": {
+  "tried": 9,
+  "saw": 0,
+  "ownerSees": true
+ },
+ "tidy": {
+  "after91days": "deleted",
+  "after89days": "still there",
+  "planned": true
+ }
+}

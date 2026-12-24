@@ -1,0 +1,30 @@
+@page { size: A4; margin: 17mm 17mm 20mm }
+:root { --ink:#1c2825; --soft:#5a6a65; --line:#d5dcd8; --tint:#f1f4f1; --critical:#8f1d0c; --high:#a8480f; --medium:#7a5500; --low:#3f5a6b; --good:#2f6b4f }
+* { box-sizing: border-box; margin: 0 }
+body { font: 13.5px/1.5 "Avenir Next", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact }
+h1 { font: 700 46px/1.05 Charter, Georgia, serif; letter-spacing: -.015em }
+h2 { font: 700 26px/1.15 Charter, Georgia, serif; break-after: avoid }
+h3 { font: 700 17.5px/1.25 Charter, Georgia, serif }
+section + section { margin-top: 40px } .new { break-before: page; margin-top: 0 !important } .keep { break-inside: avoid }
+.sub { color: var(--soft); margin-top: 10px; font-size: 14.5px }
+.verdict { margin: 30px 0 24px } .verdict p { font-size: 16px; margin-top: 8px; max-width: 590px }
+table { width: 100%; border-collapse: collapse; margin-top: 16px }
+th { text-align: left; font-weight: 600; color: var(--soft); font-size: 12.5px; padding: 0 14px 7px 0; border-bottom: 1.5px solid var(--ink) }
+td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: baseline } tr { break-inside: avoid }
+th:last-child, td:last-child { padding-right: 0 }
+.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+.n { width: 26px; font: 700 15px Charter, Georgia, serif }
+.s { font-weight: 600; white-space: nowrap } .critical { color: var(--critical) } .high { color: var(--high) } .medium { color: var(--medium) } .low { color: var(--low) } .good { color: var(--good) }
+tfoot td { border: 0; border-top: 1.5px solid var(--ink); font-weight: 700 }
+.finding { display: grid; grid-template-columns: 44px minmax(0, 1fr); padding: 18px 0; border-top: 1px solid var(--line); break-inside: avoid }
+h2 + .finding { border-top: 1.5px solid var(--ink); margin-top: 16px }
+.num { font: 700 30px/1 Charter, Georgia, serif }
+.top { display: flex; justify-content: space-between; gap: 20px; align-items: baseline }
+.finding p, .finding ol { margin-top: 7px } b { font-weight: 600 } ol { padding-left: 20px }
+pre { font: 11.5px/1.55 Menlo, monospace; background: var(--tint); border-radius: 5px; padding: 8px 12px; margin-top: 9px; white-space: pre-wrap; overflow-wrap: anywhere }
+/* only in this report */
+code { font: 11.5px Menlo, monospace }
+.phones { display: grid; grid-template-columns: 205px 205px; gap: 46px; justify-content: center; margin-top: 24px; break-inside: avoid } .phones img { width: 100%; display: block; border: 1px solid var(--line); border-radius: 14px }
+.phones p { font-weight: 600; margin-bottom: 8px } .bad { color: var(--high) }
+td.w { width: 45% } ol.tasks { columns: 2; column-gap: 18px; margin-top: 14px; padding-left: 20px } ol.tasks li { break-inside: avoid; margin-bottom: 6px }
+td.s { padding-right: 22px }

@@ -1,0 +1,46 @@
+{
+ "steps": [
+  {
+   "what": "A broken version 1.4 on the copy",
+   "got": "1.4",
+   "ms": 1352
+  },
+  {
+   "what": "What visitors see",
+   "got": {
+    "status": 500,
+    "says": "There has been a critical error on this website."
+   },
+   "ms": 279
+  },
+  {
+   "what": "The way back: only this plugin returns",
+   "got": {
+    "files": 1
+   },
+   "ms": 15
+  },
+  {
+   "what": "What visitors see now",
+   "got": {
+    "status": 200,
+    "news": "Closed on Monday 4 January. Orders go out again on Tuesday."
+   },
+   "ms": 884
+  },
+  {
+   "what": "Everyday tasks after the way back",
+   "got": {
+    "done": 10,
+    "of": 10,
+    "errors": []
+   },
+   "ms": 5723
+  },
+  {
+   "what": "A message written after the backup",
+   "got": "still there",
+   "ms": 110
+  }
+ ]
+}

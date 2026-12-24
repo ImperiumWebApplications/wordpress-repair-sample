@@ -1,0 +1,32 @@
+{
+ "outside": [],
+ "scriptErrors": [],
+ "weight": {
+  "middle": {
+   "msUntilThePicturesInViewAreThere": 17042,
+   "bytes": 20590510,
+   "files": 17
+  },
+  "all": [
+   {
+    "msUntilThePicturesInViewAreThere": 16882,
+    "bytes": 20590510,
+    "files": 17
+   },
+   {
+    "msUntilThePicturesInViewAreThere": 17042,
+    "bytes": 20590510,
+    "files": 17
+   },
+   {
+    "msUntilThePicturesInViewAreThere": 17082,
+    "bytes": 20590510,
+    "files": 17
+   }
+  ],
+  "scrolledToTheEnd": {
+   "bytes": 20590510,
+   "files": 17
+  }
+ }
+}

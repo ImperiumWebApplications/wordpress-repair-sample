@@ -1,0 +1,18 @@
+{
+ "found": {
+  "median": 120,
+  "tries": 20,
+  "range": [
+   119,
+   123
+  ]
+ },
+ "repaired": {
+  "median": 73,
+  "tries": 20,
+  "range": [
+   72,
+   79
+  ]
+ }
+}

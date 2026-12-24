@@ -1,0 +1,26 @@
+{
+ "ways": {
+  "admin-post.php": {
+   "status": 400,
+   "changed": false,
+   "scriptInThePage": false
+  },
+  "admin-ajax.php": {
+   "status": 400,
+   "changed": false,
+   "scriptInThePage": false
+  },
+  "settings page": {
+   "status": 302,
+   "changed": false,
+   "scriptInThePage": false
+  }
+ },
+ "ownerTrickedByAnotherSite": {
+  "status": 403,
+  "changed": false
+ },
+ "scriptAlreadyStored": {
+  "runs": false
+ }
+}

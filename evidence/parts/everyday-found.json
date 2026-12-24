@@ -1,0 +1,17 @@
+{
+ "tasks": {
+  "The front page opens and shows four new items": true,
+  "The shop lists all twelve items with their prices": true,
+  "A category lists only its own items": true,
+  "The search finds the three bowls": true,
+  "An item page shows price, text and button": true,
+  "An address that does not exist says so": true,
+  "The owner signs in, and a wrong password is refused": true,
+  "The owner changes a price, and the shop shows it": true,
+  "The owner adds an item, and the shop shows it": true,
+  "The owner changes the line of news, and visitors see it": true
+ },
+ "done": 10,
+ "of": 10,
+ "errors": []
+}

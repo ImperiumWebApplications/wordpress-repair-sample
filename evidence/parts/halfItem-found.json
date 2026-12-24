@@ -1,0 +1,20 @@
+{
+ "id": 38,
+ "shop": 200,
+ "listed": true,
+ "emptyPictures": 2,
+ "page": 200,
+ "errors": 3,
+ "kinds": [
+  "PHP Warning:  Attempt to read property \"tt\" on null in /site/wp-content/themes/demo-pottery/item-card.php on line 9",
+  "WordPress database error &nbsp;",
+  "PHP Warning:  Attempt to read property \"name\" on null in /site/wp-content/themes/demo-pottery/item-card.php on line 16"
+ ],
+ "phpErrors": [
+  "[24-Dec-2026 06:58:30 UTC] PHP Warning:  Attempt to read property \"tt\" on null in /site/wp-content/themes/demo-pottery/item-card.php on line 9",
+  "[24-Dec-2026 06:58:30 UTC] WordPress database error <div style=\"clear:both\">&nbsp;</div>",
+  "<div class=\"queries\" style=\"clear:both;margin-bottom:2px;border:red dotted thin;\">",
+  "<p>MySQL query:</p>",
+  "<p>SELECT COUNT(*) FROM wp_term_relationships WHERE term_taxonomy_id = </p>"
+ ]
+}
